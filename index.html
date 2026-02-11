@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de préstamos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+    rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+    crossorigin="anonymous">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/69/69524.png" class="logo">
+        <h2>Calculadora de préstamos</h2>
+
+        <input type="number" id="monto" class="sin-flechas" placeholder="Digite el monto">
+        <input type="number" id="interes" placeholder="Digite la tasa de interés anual (%)">
+        <input type="number" id="meses" placeholder="Digite el tiempo en meses">
+
+        <button id="calcular" onclick="sumar()">Calcular</button>
+
+        <div id="resultado" class="alert alert-primary" role="alert" style="display: none;">
+</div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" 
+crossorigin="anonymous"></script>
+
+<script src="js/main.js"></script>
+</body>
+</html>
